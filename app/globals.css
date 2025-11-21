@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #000000;
+  --foreground: #e0e7ff;
+  --font-sans: "Rajdhani", system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-sans);
+  }
+}
+
+/* Force dark mode only – we are in a dungeon! */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #000000;
+    --foreground: #e0e7ff;
+  }
+}
+
+/* Solo Leveling blue glow effect */
+.glow-blue {
+  text-shadow: 0 0 10px #60a5fa, 0 0 20px #3b82f6, 0 0 40px #1d4ed8;
+}
+
+.glow-purple {
+  text-shadow: 0 0 10px #c084fc, 0 0 20px #a855f7, 0 0 40px #7c3aed;
+}
+
+.glow-green {
+  text-shadow: 0 0 10px #86efac, 0 0 20px #22c55e;
+}
+
+/* Global body – black dungeon */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  min-height: 100dvh;
+}
